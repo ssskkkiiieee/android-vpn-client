@@ -1,0 +1,16 @@
+-keep class com.vpnclient.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn com.vpnclient.**
+-keep class okhttp3.** { *; }
+-keep class retrofit2.** { *; }
+-keep class androidx.lifecycle.** { *; }
+-keep class com.google.gson.** { *; }
+-keep class com.squareup.moshi.** { *; }
+-keep class javax.crypto.** { *; }
+-keep class org.bouncycastle.** { *; }
+-keep class com.vpnclient.data.model.** { *; }
+-keep class com.vpnclient.security.** { *; }
+-keep class com.vpnclient.network.** { *; }
+-keep class com.vpnclient.ui.** { *; }
+-keep class com.vpnclient.utils.** { *; }
